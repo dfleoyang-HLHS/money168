@@ -1,16 +1,16 @@
 {
   "id": "sp500",
-  "updatedAt": "2026-12-02T00:30:17.762Z",
+  "updatedAt": "2026-12-02T22:09:26.992Z",
   "source": "FRED",
   "sourceSeriesId": "SP500",
   "unit": "index",
   "frequency": "daily",
   "latest": {
-    "date": "2026-11-30",
-    "value": 7344.73,
-    "return6m": 0.023537346899243694,
-    "return12m": -0.03604623998278078,
-    "drawdownFromPeak": -0.05155617653971212
+    "date": "2026-12-01",
+    "value": 7404.2,
+    "return6m": 0.07145906381550082,
+    "return12m": -0.02478794584057742,
+    "drawdownFromPeak": -0.04387666290460457
   },
   "history": [
     {
@@ -7968,6 +7968,10 @@
     {
       "date": "2026-11-30",
       "value": 7344.73
+    },
+    {
+      "date": "2026-12-01",
+      "value": 7404.2
     }
   ]
 }

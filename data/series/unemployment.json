@@ -1,13 +1,13 @@
 {
   "id": "unemployment",
-  "updatedAt": "2026-12-04T10:50:26.669Z",
+  "updatedAt": "2026-12-04T19:29:15.599Z",
   "source": "FRED",
   "sourceSeriesId": "UNRATE",
   "unit": "%",
   "frequency": "monthly",
   "latest": {
-    "date": "2026-10-01",
-    "value": 4.1
+    "date": "2026-11-01",
+    "value": 4
   },
   "history": [
     {
@@ -381,6 +381,10 @@
     {
       "date": "2026-10-01",
       "value": 4.1
+    },
+    {
+      "date": "2026-11-01",
+      "value": 4
     }
   ]
 }

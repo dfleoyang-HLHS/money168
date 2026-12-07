@@ -1,32 +1,32 @@
 {
-  "globalUpdatedAt": "2026-12-07T00:43:54.409Z",
+  "globalUpdatedAt": "2026-12-07T09:06:34.805Z",
   "series": {
     "us10y": {
-      "updatedAt": "2026-12-07T00:43:49.945Z",
+      "updatedAt": "2026-12-07T09:06:30.575Z",
       "status": "ok"
     },
     "vix": {
-      "updatedAt": "2026-12-07T00:43:50.460Z",
+      "updatedAt": "2026-12-07T09:06:31.407Z",
       "status": "ok"
     },
     "sp500": {
-      "updatedAt": "2026-12-07T00:43:51.041Z",
+      "updatedAt": "2026-12-07T09:06:31.857Z",
       "status": "ok"
     },
     "cpi": {
-      "updatedAt": "2026-12-07T00:43:51.540Z",
+      "updatedAt": "2026-12-07T09:06:32.328Z",
       "status": "ok"
     },
     "unemployment": {
-      "updatedAt": "2026-12-07T00:43:52.001Z",
+      "updatedAt": "2026-12-07T09:06:32.765Z",
       "status": "ok"
     },
     "yield_curve": {
-      "updatedAt": "2026-12-07T00:43:52.493Z",
+      "updatedAt": "2026-12-07T09:06:33.209Z",
       "status": "ok"
     },
     "ism": {
-      "updatedAt": "2026-12-07T00:43:54.408Z",
+      "updatedAt": "2026-12-07T09:06:34.804Z",
       "status": "ok"
     },
     "sp500_pe": {

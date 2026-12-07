@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T09:06:34.816Z",
+  "updatedAt": "2026-12-07T23:24:55.369Z",
   "ruleSetId": "oppenheimer_cycle_v2",
   "estimatedPhase": {
     "id": "despair",
@@ -60,7 +60,7 @@
     "drawdown_from_peak": -0.03676082313861273,
     "unemployment_level": 4,
     "unemployment_rising_from_low": false,
-    "spread_10y_3m": 0.67,
+    "spread_10y_3m": 0.64,
     "curve_inverted": false
   },
   "crossMatrix": {

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T05:15:31.494Z",
+  "updatedAt": "2026-12-09T19:29:25.602Z",
   "ruleSetId": "oppenheimer_cycle_v2",
   "estimatedPhase": {
     "id": "despair",
@@ -55,9 +55,9 @@
     "pe_percentile_10y": 50,
     "eps_growth_yoy": 3.992334717342705,
     "eps_growth_trend": 1,
-    "return_6m": -0.010270654704562787,
-    "return_12m": -0.013803264228258394,
-    "drawdown_from_peak": -0.06061946096958881,
+    "return_6m": -0.011933726631203512,
+    "return_12m": 0.01132273200452083,
+    "drawdown_from_peak": -0.0561271073352565,
     "unemployment_level": 4,
     "unemployment_rising_from_low": false,
     "spread_10y_3m": 0.64,

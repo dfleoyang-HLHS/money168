@@ -1,14 +1,14 @@
 {
   "id": "yield_curve",
-  "updatedAt": "2026-12-10T08:37:16.523Z",
+  "updatedAt": "2026-12-11T02:04:13.626Z",
   "source": "FRED",
   "sourceSeriesId": "T10Y3M",
   "unit": "%",
   "frequency": "daily",
   "latest": {
-    "date": "2026-12-09",
-    "value": 0.54,
-    "spread10y3m": 0.54
+    "date": "2026-12-10",
+    "value": 0.57,
+    "spread10y3m": 0.57
   },
   "history": [
     {
@@ -7950,6 +7950,10 @@
     {
       "date": "2026-12-09",
       "value": 0.54
+    },
+    {
+      "date": "2026-12-10",
+      "value": 0.57
     }
   ]
 }

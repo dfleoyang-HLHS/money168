@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-10T08:37:17.962Z",
+  "updatedAt": "2026-12-11T02:04:15.383Z",
   "ruleSetId": "oppenheimer_cycle_v2",
   "estimatedPhase": {
-    "id": "despair",
-    "confidence": "medium",
+    "id": "hope",
+    "confidence": "low",
     "label": {
-      "zh": "絕望",
-      "en": "despair"
+      "zh": "希望",
+      "en": "hope"
     }
   },
   "secondaryPhases": [],
   "scores": {
-    "despair": 37,
+    "despair": 12,
     "hope": 22,
     "growth": 12,
-    "optimism": 15
+    "optimism": 0
   },
-  "scoreGap": 15,
+  "scoreGap": 10,
   "matchedRules": [
     {
       "id": "R22_ism_expansion_short_term_pullback",
@@ -24,22 +24,6 @@
       "interpretation": {
         "zh": "水準仍在擴張區，但近月動能轉負，常見於成長期向希望期過渡。",
         "en": "Level still expanding but 1m momentum negative; growth-to-hope transition pattern."
-      }
-    },
-    {
-      "id": "R06_cpi_reacceleration",
-      "signal": "caution",
-      "interpretation": {
-        "zh": "通膨黏性上升，提高緊縮與波動風險。",
-        "en": "Sticky/reaccelerating inflation raises tightening risk."
-      }
-    },
-    {
-      "id": "R07_cpi_elevated",
-      "signal": "caution",
-      "interpretation": {
-        "zh": "通膨偏高，歷史上常伴隨政策緊縮與估值壓力。",
-        "en": "Elevated inflation historically coincides with tightening and valuation pressure."
       }
     }
   ],
@@ -49,18 +33,18 @@
     "ism_momentum_1m_prev": -1,
     "ism_momentum_3m": 1.2000000000000028,
     "ism_acceleration": 0.8999999999999986,
-    "cpi_yoy": 4.080556369412025,
-    "cpi_momentum_3m": 0.5408049422183536,
-    "cpi_acceleration": 0.24402452217919812,
+    "cpi_yoy": 3.7325072370586687,
+    "cpi_momentum_3m": 0.01954913121982038,
+    "cpi_acceleration": -0.5212558109985332,
     "pe_percentile_10y": 50,
     "eps_growth_yoy": 3.992334717342705,
     "eps_growth_trend": 1,
-    "return_6m": -0.011933726631203512,
-    "return_12m": 0.01132273200452083,
-    "drawdown_from_peak": -0.0561271073352565,
+    "return_6m": -0.019736095729450898,
+    "return_12m": 0.0503126451618503,
+    "drawdown_from_peak": -0.04741986880822324,
     "unemployment_level": 4,
     "unemployment_rising_from_low": false,
-    "spread_10y_3m": 0.54,
+    "spread_10y_3m": 0.57,
     "curve_inverted": false
   },
   "crossMatrix": {

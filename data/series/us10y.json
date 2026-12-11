@@ -1,13 +1,13 @@
 {
   "id": "us10y",
-  "updatedAt": "2026-12-10T08:37:13.759Z",
+  "updatedAt": "2026-12-11T02:04:11.083Z",
   "source": "FRED",
   "sourceSeriesId": "DGS10",
   "unit": "%",
   "frequency": "daily",
   "latest": {
-    "date": "2026-12-08",
-    "value": 5.01
+    "date": "2026-12-09",
+    "value": 4.92
   },
   "history": [
     {
@@ -7945,6 +7945,10 @@
     {
       "date": "2026-12-08",
       "value": 5.01
+    },
+    {
+      "date": "2026-12-09",
+      "value": 4.92
     }
   ]
 }

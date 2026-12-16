@@ -1,13 +1,13 @@
 {
   "id": "vix",
-  "updatedAt": "2026-12-16T08:10:36.476Z",
+  "updatedAt": "2026-12-16T19:10:48.351Z",
   "source": "FRED",
   "sourceSeriesId": "VIXCLS",
   "unit": "index",
   "frequency": "daily",
   "latest": {
-    "date": "2026-12-14",
-    "value": 24.61
+    "date": "2026-12-15",
+    "value": 25.4
   },
   "history": [
     {
@@ -8141,6 +8141,10 @@
     {
       "date": "2026-12-14",
       "value": 24.61
+    },
+    {
+      "date": "2026-12-15",
+      "value": 25.4
     }
   ]
 }

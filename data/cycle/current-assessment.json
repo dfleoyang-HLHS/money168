@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T16:21:05.808Z",
+  "updatedAt": "2026-12-21T23:18:19.900Z",
   "ruleSetId": "oppenheimer_cycle_v2",
   "estimatedPhase": {
     "id": "hope",
@@ -44,7 +44,7 @@
     "drawdown_from_peak": -0.01554083480413504,
     "unemployment_level": 4,
     "unemployment_rising_from_low": false,
-    "spread_10y_3m": 0.56,
+    "spread_10y_3m": 0.57,
     "curve_inverted": false
   },
   "crossMatrix": {

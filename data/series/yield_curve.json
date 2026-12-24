@@ -1,6 +1,6 @@
 {
   "id": "yield_curve",
-  "updatedAt": "2026-12-23T23:34:17.740Z",
+  "updatedAt": "2026-12-24T03:46:06.462Z",
   "source": "FRED",
   "sourceSeriesId": "T10Y3M",
   "unit": "%",

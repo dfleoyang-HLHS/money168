@@ -1,6 +1,6 @@
 {
   "id": "sp500",
-  "updatedAt": "2026-12-26T19:09:20.528Z",
+  "updatedAt": "2026-12-26T23:09:19.705Z",
   "source": "FRED",
   "sourceSeriesId": "SP500",
   "unit": "index",
